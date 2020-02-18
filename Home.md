@@ -1,6 +1,6 @@
 # About
 Many scientists have come together to share their data, code and ideas openly and timely to fight the COVID-19 epidemic. 
-Here I've gathered and incorporated snippets from several publications and repos (see Acknowledgments) and also experimented with methods inspired by their work or other related fields (e.g. Social Network Analysis, gene expression networks, compartmental modeling).
+Here I've gathered and incorporated snippets from several publications and repos (see [Acknowledgments](https://github.com/yenlow/nCoV2019/wiki/Acknowledgements)) and also experimented with methods inspired by their work or other related fields (e.g. Social Network Analysis, gene expression networks, compartmental modeling).
 
 # What this repo does (so far)
 1. Downloads line lists from [Google spreadsheet](https://docs.google.com/spreadsheets/d/1itaohdPiAeniCXNlntNztZ_oRvjh0HsGuJXUJWET008/edit#gid=0)
