@@ -7,7 +7,7 @@ We are based in SF Bay but collaborate remotely to solve this public health cris
 - **Github:** https://github.com/yenlow/nCoV2019
 - **Slack channel:** [coronavirus2020.slack.com](https://app.slack.com/client/TT3PHCRFG/CSRBY0Y9X)
 - **[Google shared drive](https://drive.google.com/drive/folders/1K8UVAS1KKkukU-WlcUYVeeI7DsXXoGU_?usp=sharing)** 
-
+Email yenlow@gmail.com to join or [contribute](https://github.com/yenlow/nCoV2019/wiki/Data-and-code-suggestions) code and ideas here in the [Wiki](https://github.com/yenlow/nCoV2019/wiki/Data-and-code-suggestions) or [Issues](https://github.com/yenlow/nCoV2019/issues)!
 
 # What this repo does (so far)
 1. Downloads line lists from [Google spreadsheet](https://docs.google.com/spreadsheets/d/1itaohdPiAeniCXNlntNztZ_oRvjh0HsGuJXUJWET008/edit#gid=0)
@@ -26,4 +26,4 @@ Epidemiology has always thrived on big data. Even back in the 1840s, [John Snow]
 Today, we have even more data and methods available. This [figure](http://doi.org/10.1098/rstb.2018.0276) is a good way to see how they may all come together. With advances in deep sequential models, graph networks, stochastic agent-based modeling, etc, we can get really inventive!
 ![Outbreak epidemiology methods](https://royalsocietypublishing.org/cms/asset/7a1b3117-3a4c-4fda-a837-720ded4f8a84/rstb20180276f02.jpg)
 
-Contribute code and ideas!
+[Contribute](https://github.com/yenlow/nCoV2019/wiki/Data-and-code-suggestions) code and ideas!
