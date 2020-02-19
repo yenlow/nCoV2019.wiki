@@ -27,4 +27,10 @@ Epidemiology has always thrived on big data. Even back in the 1840s, [John Snow]
 Today, we have even more data and methods available. This [figure](http://doi.org/10.1098/rstb.2018.0276) is a good way to see how they may all come together. With advances in deep sequential models, graph networks, stochastic agent-based modeling, etc, we can get really inventive!
 ![Outbreak epidemiology methods](https://royalsocietypublishing.org/cms/asset/7a1b3117-3a4c-4fda-a837-720ded4f8a84/rstb20180276f02.jpg)
 
-### [Contribute](https://github.com/yenlow/nCoV2019/wiki/Data-and-code-suggestions) code and ideas!
+# Read more
+- [What scientists have found](https://github.com/yenlow/nCoV2019/wiki/What-scientists-know-so-far)
+- [Contribute](https://github.com/yenlow/nCoV2019/wiki/Data-and-code-suggestions) code and ideas!
+- [Scientific transparency news link, 1st Feb, 2020](https://qz.com/1795103/coronavirus-is-a-proving-ground-for-scientific-transparency/
+- [Scientific American, 13 Feb 2020](https://www.scientificamerican.com/article/heres-how-computer-models-simulate-the-future-spread-of-new-coronavirus)
+
+
