@@ -30,7 +30,7 @@ Today, we have even more data and methods available. This [figure](http://doi.or
 # Read more
 - [What scientists have found](https://github.com/yenlow/nCoV2019/wiki/What-scientists-know-so-far)
 - [Contribute](https://github.com/yenlow/nCoV2019/wiki/Data-and-code-suggestions) code and ideas!
-- [Scientific transparency news link, 1st Feb, 2020](https://qz.com/1795103/coronavirus-is-a-proving-ground-for-scientific-transparency/
+- [Scientific transparency news link, 1st Feb, 2020](https://qz.com/1795103/coronavirus-is-a-proving-ground-for-scientific-transparency/)
 - [Scientific American, 13 Feb 2020](https://www.scientificamerican.com/article/heres-how-computer-models-simulate-the-future-spread-of-new-coronavirus)
 
 
